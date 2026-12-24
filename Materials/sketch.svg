@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 360 640">
+<rect width="360" height="640" fill="white"/>
+<g fill="none" stroke="#333" stroke-width="1.2">
+<rect x="2" y="2" width="356" height="636"/>
+<rect x="20" y="78" width="320" height="66"/>
+<path d="M20 305H340 M20 355H340 M20 407H340 M315 384l7 7 7-7 M20 538H340"/>
+<rect x="20" y="425" width="320" height="43" fill="#eee"/>
+<rect x="250" y="558" width="90" height="38"/>
+</g>
+<g fill="#111" font-family="DejaVu Sans" font-size="16">
+<text x="180" y="49" text-anchor="middle" font-weight="bold" font-size="23">Учёт расходов</text>
+<text x="180" y="119" text-anchor="middle" font-size="21" font-weight="bold">Баланс: 0,00 ₽</text>
+<text x="20" y="175">Доходы: 0,00 ₽</text><text x="20" y="201">Расходы: 0,00 ₽</text>
+<text x="20" y="249" font-weight="bold">Новая операция</text>
+<text x="23" y="293">Название операции</text><text x="23" y="344">Сумма в рублях</text>
+<text x="23" y="393">Расход / Доход</text>
+<text x="180" y="452" text-anchor="middle">Добавить операцию</text>
+<text x="20" y="520" font-weight="bold">История операций</text>
+<text x="20" y="571">Название</text><text x="20" y="597">Тип и сумма</text>
+<text x="295" y="582" text-anchor="middle" font-size="14">Удалить</text>
+</g></svg>
